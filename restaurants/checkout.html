@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Checkout - Saffron & Silk</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <section class="checkout">
+    <div class="checkout-container">
+      <h2 class="section-title">Checkout</h2>
+
+      <!-- Cart Summary -->
+      <div class="cart-summary">
+        <h3>Your Cart</h3>
+        <table id="cartTable">
+          <thead>
+            <tr>
+              <th>Item</th>
+              <th>Qty</th>
+              <th>Price</th>
+              <th>Total</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- Items injected by JS -->
+          </tbody>
+        </table>
+        <p class="cart-total">Grand Total: ₹<span id="grandTotal">0</span></p>
+      </div>
+
+      <!-- Customer Info -->
+      <div class="checkout-form">
+        <h3>Billing Details</h3>
+        <form id="checkoutForm">
+          <div class="form-group">
+            <input type="text" class="form-input" placeholder="Full Name" required>
+          </div>
+          <div class="form-group">
+            <input type="email" class="form-input" placeholder="Email Address" required>
+          </div>
+          <div class="form-group">
+            <input type="text" class="form-input" placeholder="Shipping Address" required>
+          </div>
+          <div class="form-group">
+            <select class="form-input" required>
+              <option value="">Select Payment Method</option>
+              <option value="card">Credit/Debit Card</option>
+              <option value="upi">UPI</option>
+              <option value="cod">Cash on Delivery</option>
+            </select>
+          </div>
+          <button type="submit" class="btn-submit">Place Order</button>
+        </form>
+        <div id="orderSuccess" class="form-success">✅ Order placed successfully!</div>
+      </div>
+    </div>
+  </section>
+</body>
+<script src="checkout.js"></script>
+</html>
